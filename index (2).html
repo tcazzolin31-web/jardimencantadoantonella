@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jardim Encantado da Antonella</title>
+<meta name="claude:search" content="Convite interativo de aniversário de 1 aninho com tema Jardim Encantado. Uma tela inicial com portões de jardim que se abrem, flores desenhadas que desabrocham e balançam pelas bordas, borboletas e brilhos. Títulos em fonte cursiva manuscrita. Layout em moldura de arco, tons pastel de rosa, verde-sálvia e dourado, com data em destaque, contagem regressiva, mapa e confirmação por WhatsApp. Também chamado de convite digital de festa infantil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--ink:#52674d;--rose:#a76d83;--gold:#bda36d;--btn:#657c60;--page:#e8eee1;
+--grad:radial-gradient(ellipse at 50% 35%,#fffdf4,#f8e8ed 75%,#dce8d6);--frame:#fffdf4dd;--cover:linear-gradient(150deg,#f9e7ef,#e0ead8)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--ink:#d6e4d0;--rose:#e3a9bf;--gold:#cdb27a;--btn:#7d9a77;--page:#1b221a;--grad:radial-gradient(ellipse at 50% 35%,#2f2a33,#2a2130 75%,#1f2a20);--frame:#26202bdd;--cover:linear-gradient(150deg,#2e2230,#1f2b21)}}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#d6e4d0;--rose:#e3a9bf;--gold:#cdb27a;--btn:#7d9a77;--page:#1b221a;--grad:radial-gradient(ellipse at 50% 35%,#2f2a33,#2a2130 75%,#1f2a20);--frame:#26202bdd;--cover:linear-gradient(150deg,#2e2230,#1f2b21)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:Georgia,serif;text-align:center}
+main{position:relative;overflow:hidden;max-width:480px;min-height:100svh;margin:auto;background:var(--grad);padding:35px 24px;display:grid;place-items:center}
+.frame{width:100%;border:1px solid var(--gold);border-radius:48% 48% 18px 18px/22% 22% 18px 18px;padding:65px 15px 45px;background:var(--frame);z-index:2;box-shadow:0 12px 50px #9b8a7033;outline:1px solid var(--gold);outline-offset:-10px}
+h1{font-family:"Dancing Script","Brush Script MT",cursive;font-size:clamp(54px,16vw,80px);font-weight:600;font-style:normal;line-height:1.05;color:var(--rose);margin:12px 0}
+h2{font-family:"Dancing Script","Brush Script MT",cursive;font-weight:600;font-size:34px;margin:8px}
+small{letter-spacing:4px;text-transform:uppercase;font-size:12px;color:var(--rose)}
+p{line-height:1.6;text-wrap:balance}
+button,a.btn{display:block;margin:14px auto;padding:13px 28px;border:1px solid var(--gold);border-radius:30px;background:var(--btn);color:#fff;font:15px Georgia,serif;letter-spacing:1.5px;text-decoration:none;cursor:pointer;width:max-content;max-width:100%;box-shadow:0 6px 16px #657c6038;transition:transform .2s,box-shadow .2s}
+button:hover,a.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px #657c6048}
+button:active,a.btn:active{transform:scale(.97)}
+button:focus-visible,a.btn:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+a.btn.ghost{background:transparent;color:var(--btn);box-shadow:none}
+.cover{position:fixed;inset:0;z-index:5;display:grid;place-content:center;justify-items:center;background:var(--cover);transition:opacity 1.3s .6s,transform 1.3s .6s,visibility 0s 1.9s;padding:28px;color:var(--ink)}
+.open .cover{opacity:0;transform:scale(1.2);pointer-events:none;visibility:hidden}
+.cover h1{font-size:62px}
+.gate{display:flex;width:min(230px,66vw);height:170px;margin:0 auto 18px;border:1px solid var(--gold);border-radius:50% 50% 8px 8px/38% 38% 8px 8px;overflow:hidden;perspective:600px;background:#ffffff55}
+.door{flex:1;background:repeating-linear-gradient(90deg,#a0b69a 0 4px,transparent 4px 18px);transform-origin:left;transition:transform .9s}
+.door.r{transform-origin:right;border-left:1px solid var(--gold)}
+.open .door{transform:rotateY(-78deg)}
+.open .door.r{transform:rotateY(78deg)}
+.flower{position:absolute;z-index:3;pointer-events:none;transform:scale(0);transform-origin:bottom}
+.open .flower{animation:bloom .9s cubic-bezier(.34,1.56,.64,1) var(--d) both,sway 4s ease-in-out calc(var(--d) + .9s) infinite alternate}
+.butterfly{position:absolute;z-index:4;pointer-events:none;animation:fly 9s ease-in-out infinite alternate;font-size:29px}
+.spark{position:absolute;color:#c7a86b;animation:twinkle 2s infinite alternate;pointer-events:none}
+.pop{position:absolute;z-index:6;font-size:30px;pointer-events:none;animation:pop 1.3s ease-out both}
+@keyframes bloom{from{transform:scale(0) rotate(-30deg);opacity:0}to{transform:scale(1) rotate(0);opacity:1}}
+@keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(8deg)}}
+@keyframes fly{0%{transform:translate(0,0) rotate(-15deg)}50%{transform:translate(95px,-65px) rotate(15deg)}100%{transform:translate(-15px,75px) rotate(-10deg)}}
+@keyframes twinkle{to{opacity:.1;transform:scale(.5)}}
+@keyframes pop{0%{transform:translate(-50%,-50%) scale(0) rotate(-30deg);opacity:1}40%{transform:translate(-50%,-90%) scale(1.3) rotate(10deg)}100%{transform:translate(-50%,-230%) scale(1);opacity:0}}
+.date{font-family:"Dancing Script","Brush Script MT",cursive;font-weight:600;font-size:34px;color:var(--rose);margin:20px 0 0}
+.rule{color:var(--gold);letter-spacing:8px}
+.day{font-family:"Dancing Script","Brush Script MT",cursive;font-weight:600;font-size:96px;line-height:.9;color:var(--rose);margin:8px 0 0}
+.date{margin:0 0 4px}
+.time{margin:0;letter-spacing:2px}
+.open .frame>*{animation:appear .9s calc(.9s + var(--i,0)*.1s) both}
+.hidden{visibility:hidden}
+.open .hidden{visibility:visible;animation:appear 1.8s .5s both}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.note{font-size:13px;color:var(--rose);font-style:italic}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flower{transform:none!important}}
+</style>
+</head>
+<body>
+<main id="garden">
+<div class="frame hidden">
+  <small>Você é nosso convidado</small>
+  <p>Entre flores, sonhos e borboletas,<br>uma pequena flor completa seu primeiro ano!</p>
+  <div class="rule">✧ ❀ ✧</div>
+  <h1>Antonella</h1>
+  <h2>1 aninho</h2>
+  <p>Jardim Encantado</p>
+  <div class="rule">✧ ❀ ✧</div>
+  <small>Sábado</small>
+  <div class="day">13</div>
+  <div class="date">fevereiro de 2027</div>
+  <p class="time">16h às 19h30</p>
+  <p id="count" class="note"></p>
+  <p><strong>Salão de festas Premium Residence</strong><br>Indaiatuba, SP</p>
+  <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Premium+Residence+Indaiatuba+SP">Ver localização</a>
+  <a class="btn" id="rsvp" target="_blank" rel="noopener" href="#">Confirmar presença</a>
+  <p class="note">Sua presença fará nosso jardim florescer!</p>
+  <p class="note">Toque na tela e faça nascer florzinhas ✿</p>
+</div>
+<div class="cover">
+  <small>Um convite especial</small>
+  <div class="rule">✧ ❀ ✧</div>
+  <h1>Jardim<br>Encantado</h1>
+  <div class="gate"><i class="door"></i><i class="door r"></i></div>
+  <h2>Antonella • 1 ano</h2>
+  <p>Uma pequena flor, uma grande alegria.</p>
+  <button id="openBtn">Toque para abrir o jardim ✨</button>
+</div>
+</main>
+<script>
+var g=document.getElementById('garden'),colors=['#dba7ba','#c5b2d9','#e8c9a2','#e7b8c8'];
+for(var i=0;i<22;i++){
+  var f=document.createElement('div');f.className='flower';var c=colors[i%4];
+  f.style.cssText=(i%2?'right':'left')+':'+(-20+(i%3)*12)+'px;top:'+((i*4.4)%92)+'%;width:'+(50+i%4*12)+'px;--d:'+(0.4+i*0.07).toFixed(2)+'s';
+  var petals='';for(var j=0;j<6;j++)petals+='<ellipse cx="45" cy="18" rx="12" ry="21" fill="'+c+'" opacity=".88" transform="rotate('+(j*60)+' 45 35)"/>';
+  f.innerHTML='<svg viewBox="0 0 90 120"><path d="M45 115 Q25 80 45 35" fill="none" stroke="#78956e" stroke-width="3"/><path d="M39 88 Q5 65 10 95 Q25 105 39 88 M40 72 Q80 47 75 77 Q60 90 40 72" fill="#a0b69a"/>'+petals+'<circle cx="45" cy="35" r="8" fill="#c8a86a"/></svg>';
+  g.appendChild(f);
+}
+for(var i=0;i<4;i++){var b=document.createElement('div');b.className='butterfly';b.textContent='🦋';b.style.cssText='left:'+(8+i*20)+'%;top:'+(12+i*19)+'%;animation-delay:'+(-i*2)+'s';g.appendChild(b);}
+for(var i=0;i<24;i++){var s=document.createElement('span');s.className='spark';s.textContent='✦';s.style.cssText='left:'+((i*37)%100)+'%;top:'+((i*23)%100)+'%;animation-delay:'+(-i*.17)+'s;z-index:4';g.appendChild(s);}
+
+Array.prototype.forEach.call(document.querySelectorAll('.frame>*'),function(el,i){el.style.setProperty('--i',i);});
+document.getElementById('openBtn').onclick=function(){g.classList.add('open');this.tabIndex=-1;};
+
+g.addEventListener('pointerdown',function(e){
+  if(!g.classList.contains('open')||e.target.closest('a,button'))return;
+  var r=g.getBoundingClientRect(),p=document.createElement('span'),ch=['❀','✿','❁','🦋'];
+  p.className='pop';p.textContent=ch[Math.floor(Math.random()*4)];
+  p.style.cssText='left:'+(e.clientX-r.left)+'px;top:'+(e.clientY-r.top)+'px;color:'+colors[Math.floor(Math.random()*4)];
+  g.appendChild(p);setTimeout(function(){p.remove();},1400);
+});
+
+var t='Olá! Confirmo minha presença no aniversário de 1 ano da Antonella, dia 13/02/2027!';
+document.getElementById('rsvp').href='https://wa.me/5511974553646?text='+encodeURIComponent(t);
+
+var target=new Date(2027,1,13,16,0,0).getTime(),cEl=document.getElementById('count');
+function tick(){
+  var d=target-Date.now();
+  if(d<=0){cEl.textContent='Obrigada por celebrar com a gente 💛';return;}
+  var dias=Math.floor(d/86400000),h=Math.floor(d%86400000/3600000);
+  cEl.textContent='Faltam '+dias+(dias===1?' dia':' dias')+' e '+h+'h para a festa 🌷';
+}
+tick();setInterval(tick,60000);
+</script>
+</body>
+</html>
