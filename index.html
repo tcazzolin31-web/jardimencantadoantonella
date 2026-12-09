@@ -62,11 +62,11 @@ a.btn.ghost{background:transparent;color:var(--btn);box-shadow:none}
 .envelope{position:relative;width:min(270px,76vw);height:165px;background:linear-gradient(145deg,#f9dce6,#e7b8ca);border:1px solid #c89baa;border-radius:8px;margin:24px auto;box-shadow:0 12px 30px #a76d8340;isolation:isolate}.envelope:before{content:'';position:absolute;inset:0;background:#f5d2df;clip-path:polygon(0 0,50% 66%,100% 0);filter:drop-shadow(0 2px 2px #b48a99);z-index:1;transform-origin:top;transition:transform .8s}.envelope:after{content:'';position:absolute;inset:0;background:linear-gradient(30deg,#e9b7ca,#fce5ec);clip-path:polygon(0 100%,0 25%,50% 67%,100% 25%,100% 100%)}.seal{position:absolute;z-index:3;top:48%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#f4df9f,#b28a47);border:3px double #f7e6b6;color:#725324;font:36px 'Dancing Script',cursive;display:grid;place-items:center;box-shadow:0 3px 8px #77532d55}.open .envelope:before{transform:rotateX(160deg)}.open .seal{opacity:0;transition:opacity .4s}.cover .ornament{font-size:29px;color:#a76d83;letter-spacing:12px}.cover h1{font-size:clamp(44px,12vw,62px)}
 </style>
 <meta property="og:url" content="https://tcazzolin31-web.github.io/jardimencantadoantonella/">
-<meta property="og:image" content="https://tcazzolin31-web.github.io/jardimencantadoantonella/capa-whatsapp.jpg">
-<meta property="og:image:secure_url" content="https://tcazzolin31-web.github.io/jardimencantadoantonella/capa-whatsapp.jpg">
+<meta property="og:image" content="https://tcazzolin31-web.github.io/jardimencantadoantonella/capa-whatsapp-v2.jpg">
+<meta property="og:image:secure_url" content="https://tcazzolin31-web.github.io/jardimencantadoantonella/capa-whatsapp-v2.jpg">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1536">
-<meta property="og:image:height" content="806">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
 <meta property="og:image:alt" content="Jardim Encantado da Antonella — convite de 1 ano">
 <link rel="canonical" href="https://tcazzolin31-web.github.io/jardimencantadoantonella/">
 <meta property="og:locale" content="pt_BR">
@@ -106,35 +106,55 @@ main{--gutter:clamp(16px,5vw,26px);--flower-max:clamp(34px,13vw,62px);padding-in
 .flower svg{display:block;width:100%;height:auto}
 @media(max-width:340px){.frame{padding-inline:24px}.frame h1{font-size:clamp(36px,13vw,48px)}}
 </style>
+<style>
+:root{--rose:#a65460;--ink:#53613b;--gold:#c69b53;--btn:#58683b}
+main{max-width:560px;padding:18px 0;--flower-max:clamp(26px,9vw,48px);background:radial-gradient(ellipse at center,#fff7e8,#e9c8c5 90%)}
+.frame{width:calc(100% - 26px);padding:clamp(64px,17vw,90px) 15% 32px;border-radius:48% 48% 20px 20px/90px 90px 20px 20px;background:radial-gradient(ellipse at 50% 45%,#fff9ed,#f9e8d4);border:2px solid #c69b53;outline:1px solid #e4bc77;outline-offset:-7px;box-shadow:0 0 24px #bd945955;isolation:isolate}
+.frame:before,.frame:after{content:'';position:absolute;top:-12px;bottom:-8px;width:19%;pointer-events:none;z-index:-1;background-size:100% 100%;background-repeat:no-repeat;animation:edge-sway 7s ease-in-out infinite alternate;mask-image:linear-gradient(to right,#000 70%,transparent)}
+.frame:before{left:-13px;background-image:url('flores-esquerda.webp')}.frame:after{right:-13px;background-image:url('flores-direita.webp');mask-image:linear-gradient(to left,#000 70%,transparent);animation-delay:-3s}
+@keyframes edge-sway{from{transform:translateX(-1px)}to{transform:translateX(2px)}}
+.frame h1{font-size:clamp(43px,13vw,76px);margin:12px -8px 0;overflow-wrap:normal}.frame h2{font-size:clamp(28px,9vw,45px);margin:0 0 12px;color:#78804a}.frame small{color:#657044;letter-spacing:2px}.frame .rule{margin:12px 0;color:#b88b42}.frame .day{font-size:clamp(58px,18vw,88px)}.frame .date{font-size:clamp(22px,7vw,34px)}.frame p{margin:13px 0;line-height:1.45}.frame a.btn{font-size:clamp(12px,3.7vw,16px);width:100%;padding:11px 6px;margin:10px auto;letter-spacing:0;background:linear-gradient(120deg,#78854b,#45552d)}.frame a.ghost{background:#fff8edaa;color:#59673d}.frame .note{margin-top:23px;color:#a65460}.frame .flower{width:calc(var(--flower-max)*var(--flower-scale,1));filter:drop-shadow(0 2px 3px #9b654744)}
+.open .spark{z-index:4!important;color:#fff4bf;text-shadow:0 0 5px #e5a32b,0 0 12px #e8b24a;font-size:13px}.open .butterfly{z-index:4!important;width:30px;opacity:.9}.butterfly svg{width:100%;overflow:visible}.wing{transform-box:fill-box;transform-origin:center;animation:flap .85s ease-in-out infinite alternate}@keyframes flap{to{transform:scaleX(.45)}}
+@media(prefers-reduced-motion:reduce){.frame:before,.frame:after,.wing{animation:none!important}}
+</style><style>
+.cover.cottage-cover{padding:0;display:grid;place-items:center;background:radial-gradient(ellipse,#f4d8b4,#536044);overflow:hidden}
+button.cottage{position:relative;display:block;isolation:isolate;width:min(100vw,calc(100svh * 2 / 3));max-width:none;aspect-ratio:2/3;margin:0;padding:0;border:0;border-radius:0;background:#f4d8b4;box-shadow:0 0 60px #382d2866;overflow:hidden;transform:none;line-height:0;letter-spacing:0}
+button.cottage:hover,button.cottage:active{transform:none;box-shadow:0 0 60px #382d2866}
+.cottage img{width:100%;height:100%;display:block;object-fit:contain}
+.door-light,.door-half,.cottage-glints{position:absolute;inset:0;pointer-events:none}
+.door-light{clip-path:polygon(30.5% 78%,30.5% 50%,32% 46%,36% 43%,42% 41.5%,49.6% 41%,57% 41.5%,64% 44%,68% 48%,69% 78%);background:radial-gradient(ellipse at 50% 61%,#fffef2,#ffe3a0 22%,#efb85d 48%,transparent 70%);opacity:0;transition:opacity .65s}
+.door-half{background:url('casinha.webp') center/100% 100% no-repeat;transition:transform 1s cubic-bezier(.4,0,.2,1),opacity .8s .2s}
+.door-half.left{clip-path:polygon(30.5% 78%,30.5% 50%,32% 46%,36% 43%,42% 41.5%,49.6% 41%,49.6% 78%);transform-origin:30.5% 60%}
+.door-half.right{clip-path:polygon(49.6% 41%,57% 41.5%,64% 44%,68% 48%,69% 78%,49.6% 78%);transform-origin:69% 60%}
+.open .door-light{opacity:1}.open .door-half.left{transform:perspective(500px) rotateY(-72deg);opacity:0}.open .door-half.right{transform:perspective(500px) rotateY(72deg);opacity:0}
+.cottage-glints i{position:absolute;left:var(--x);top:var(--y);width:4px;height:4px;border-radius:50%;background:#fff7ce;box-shadow:0 0 7px 3px #ffd77e;animation:cottageTwinkle 2.8s var(--delay) infinite alternate}
+@keyframes cottageTwinkle{0%,20%{opacity:.05;transform:scale(.5)}70%,100%{opacity:.95;transform:scale(1.3)}}
+@media(prefers-reduced-motion:reduce){.cottage-glints i{animation:none;opacity:.4}.door-half,.door-light{transition:none}}
+</style>
 </head>
 <body>
 <main id="garden">
 <article class="frame hidden" tabindex="-1" aria-labelledby="name">
-  <small>Você é nosso convidado</small>
-  <p>Entre flores, sonhos e borboletas,<br>uma pequena flor completa seu primeiro ano!</p>
+  <small>Jardim Encantado</small>
   <div class="rule">✧ ❀ ✧</div>
   <h1 id="name">Antonella</h1>
   <h2>1 aninho</h2>
-  <p>Jardim Encantado</p>
   <div class="rule">✧ ❀ ✧</div>
   <small>Sábado</small>
   <div class="day">13</div>
   <div class="date">fevereiro de 2027</div>
   <p class="time">16h às 19h30</p>
-  <p><strong>Salão de festas Premium Residence</strong><br>Indaiatuba, SP</p>
+  <p>Salão de festas<br><strong>Premium Residence</strong><br>Indaiatuba, SP</p>
   <a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Premium+Residence+Indaiatuba+SP">Ver localização</a>
   <a class="btn" id="rsvp" target="_blank" rel="noopener" href="https://wa.me/5511974553646?text=Ol%C3%A1%21%20Confirmo%20minha%20presen%C3%A7a%20no%20anivers%C3%A1rio%20da%20Antonella%21">Confirmar presença</a>
-  <p class="note">Sua presença fará nosso jardim florescer!</p>
-  <p class="note">Toque na tela e faça nascer florzinhas ✿</p>
+  <p class="note">Com amor, Antonella.</p>
 </article>
-<div class="cover">
-  <small>Um convite especial</small>
-  <div class="rule">✧ ❀ ✧</div>
-  <h1>Jardim<br>Encantado</h1>
-  <div class="ornament" aria-hidden="true">❀ ✿ 🦋 ✿ ❀</div><div class="envelope" aria-hidden="true"><span class="letter">Antonella</span><span class="seal">A</span></div>
-  <h2>Antonella • 1 ano</h2>
-  <p>Um convite especial para você entrar no<br>Jardim Encantado da Antonella.</p>
-  <button id="openBtn">Toque para abrir o jardim ✨</button>
+<div class="cover cottage-cover">
+  <button id="openBtn" class="cottage" aria-label="Abrir a porta do Jardim Encantado da Antonella">
+    <img src="casinha.webp" alt="Jardim Encantado — Antonella, 1 aninho. Toque na porta e abra o convite." fetchpriority="high">
+    <span class="door-light" aria-hidden="true"></span><span class="door-half left" aria-hidden="true"></span><span class="door-half right" aria-hidden="true"></span>
+    <span class="cottage-glints" aria-hidden="true"><i style="--x:7%;--y:11%;--delay:0.0s"></i><i style="--x:44%;--y:34%;--delay:0.23s"></i><i style="--x:81%;--y:57%;--delay:0.46s"></i><i style="--x:22%;--y:80%;--delay:0.6900000000000001s"></i><i style="--x:59%;--y:7%;--delay:0.92s"></i><i style="--x:0%;--y:30%;--delay:1.1500000000000001s"></i><i style="--x:37%;--y:53%;--delay:1.3800000000000001s"></i><i style="--x:74%;--y:76%;--delay:1.61s"></i><i style="--x:15%;--y:3%;--delay:1.84s"></i><i style="--x:52%;--y:26%;--delay:2.0700000000000003s"></i><i style="--x:89%;--y:49%;--delay:2.3000000000000003s"></i><i style="--x:30%;--y:72%;--delay:2.5300000000000002s"></i><i style="--x:67%;--y:95%;--delay:2.7600000000000002s"></i><i style="--x:8%;--y:22%;--delay:2.99s"></i><i style="--x:45%;--y:45%;--delay:3.22s"></i><i style="--x:82%;--y:68%;--delay:3.45s"></i><i style="--x:23%;--y:91%;--delay:3.68s"></i><i style="--x:60%;--y:18%;--delay:3.91s"></i><i style="--x:1%;--y:41%;--delay:4.140000000000001s"></i><i style="--x:38%;--y:64%;--delay:4.37s"></i><i style="--x:75%;--y:87%;--delay:4.6000000000000005s"></i><i style="--x:16%;--y:14%;--delay:4.83s"></i><i style="--x:53%;--y:37%;--delay:5.0600000000000005s"></i><i style="--x:90%;--y:60%;--delay:5.29s"></i></span>
+  </button>
 </div>
 <button id="mute" class="mute" aria-label="Ligar música" aria-pressed="false" title="Música">🔔</button>
 <audio id="bgm" loop preload="none" src="jardim.mp3"></audio>
@@ -142,7 +162,7 @@ main{--gutter:clamp(16px,5vw,26px);--flower-max:clamp(34px,13vw,62px);padding-in
 <script>
 (() => {
 "use strict";
-var g=document.getElementById('garden'),colors=['#dba7ba','#c5b2d9','#e8c9a2','#e7b8c8'];
+var g=document.getElementById('garden'),colors=['#e6a2ac','#f9e7cb','#edc2bd','#d88e9b'];
 for(var i=0;i<22;i++){
   var f=document.createElement('div');f.className='flower';var c=colors[i%4];
   f.style.cssText=(i%2?'right':'left')+':calc(var(--flower-max) * -.48);top:'+(7+Math.floor(i/2)*8.1)+'%;--flower-scale:'+(0.85+i%4*.05)+';--d:'+(0.4+i*0.07).toFixed(2)+'s';
@@ -150,7 +170,7 @@ for(var i=0;i<22;i++){
   f.innerHTML='<svg viewBox="0 0 90 120"><path d="M45 115 Q25 80 45 35" fill="none" stroke="#78956e" stroke-width="3"/><path d="M39 88 Q5 65 10 95 Q25 105 39 88 M40 72 Q80 47 75 77 Q60 90 40 72" fill="#a0b69a"/>'+petals+'<circle cx="45" cy="35" r="8" fill="#c8a86a"/></svg>';
   f.setAttribute("aria-hidden","true");document.querySelector(".frame").appendChild(f);
 }
-for(var i=0;i<4;i++){var b=document.createElement('div');b.className='butterfly';b.textContent='🦋';b.style.cssText='left:'+(8+i*20)+'%;top:'+(12+i*19)+'%;animation-delay:'+(-i*2)+'s';b.setAttribute("aria-hidden","true");g.appendChild(b);}
+for(var i=0;i<4;i++){var b=document.createElement('div');b.className='butterfly';b.innerHTML='<svg viewBox="0 0 60 48"><g class="wing" fill="#f5c7c8" stroke="#b58a43" stroke-width="1.3"><path d="M30 25C-8 -15 -9 32 30 28C0 55 20 53 30 29"/><path d="M30 25C68 -15 69 32 30 28C60 55 40 53 30 29"/></g><path d="M30 15V36" stroke="#a67b3c" stroke-width="2"/></svg>' ;b.style.cssText='left:'+(8+i*20)+'%;top:'+(12+i*19)+'%;animation-delay:'+(-i*2)+'s';b.setAttribute("aria-hidden","true");g.appendChild(b);}
 for(var i=0;i<24;i++){var s=document.createElement('span');s.className='spark';s.textContent='✦';s.style.cssText='left:'+((i*37)%100)+'%;top:'+((i*23)%100)+'%;animation-delay:'+(-i*.17)+'s;z-index:4';s.setAttribute("aria-hidden","true");g.appendChild(s);}
 
 Array.prototype.forEach.call(document.querySelectorAll('.frame>*'),function(el,i){el.style.setProperty('--i',i);});
