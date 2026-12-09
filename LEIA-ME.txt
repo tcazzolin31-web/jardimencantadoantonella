@@ -1,0 +1,1 @@
+Publique index.html, jardim.mp3 e capa-whatsapp.jpg na raiz do repositório GitHub Pages existente. A URL Open Graph permanece a original. O áudio é o mesmo do HTML enviado. Teste o link no WhatsApp após publicar. A confirmação abre uma conversa, não registra presença automaticamente.
